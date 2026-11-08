@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Update recomp-kit to `d7b33b1`: faster x87 translation, accurate browser
+  sleeps, typed capitals with Shift, Winsock reported as network-down and crash
+  reports in the web player. The kit's translator entry check now accepts the
+  16 functions that combine SEH and x87 code, and the 1 GB guest keeps its
+  run-time web arena. The translation is regenerated.
+
 - Pin kit `9dff77f` for browser GPU readback, preserved transfer rectangles
   and bounded DirectDraw records during complete window presents. Restore
   the first map, dialogue, chest, movement and save/load UI; document browser

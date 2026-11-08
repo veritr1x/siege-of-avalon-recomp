@@ -84,3 +84,15 @@ are preserved; only disposable browser profiles were used.
 All ten portable project tests pass with the MinGW runtime on PATH. Private
 build logs, screenshots and browser diagnostics remain ignored. Historical
 native/device results were not all rerun for this browser update.
+
+## Kit refresh to d7b33b1
+
+Updated to recomp-kit `d7b33b12b2ab1ea30c831758f3af424566206959`. The
+translation was regenerated and the real Emscripten 6.0.11 build passes; the
+project tests pass and the kit's portable suite shows only its four known
+Windows environment failures. This pin needed two kit fixes found here: 16
+functions combining SEH and x87 code had failed the translator's entry check,
+and a static 1 GB guest arena did not fit the module's initial memory. A fresh
+streamed Chromium profile mounted the installation, streamed all 1,635 MiB and
+reached the Anthology launcher. The first-map flow above was not rerun on this
+pin; synthetic CDP clicks do not drive the game's cursor.
